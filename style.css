@@ -1,0 +1,15 @@
+@font-face { font-family: "Press Start 2P"; src: url(fonts/PressStart2P-Regular.ttf); font-display: swap; }
+:root { color-scheme: light dark; --page: #f2f2f7; --card: #fff; --ink: #2b1220; --accent: #a31836; --sky: #8ff2d2; }
+@media (prefers-color-scheme: dark) { :root { --page: #000; --card: #1c1c1e; --ink: #fff; --accent: #ffd27a; --sky: #0b2a3a; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 18px/1.6 -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; overflow-wrap: anywhere; }
+header { background: var(--sky); padding: 40px 20px; display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center; }
+header img { image-rendering: pixelated; border-radius: 16px; }
+h1 { font: 20px/1.6 "Press Start 2P", monospace; margin: 0; overflow-wrap: normal; }
+main { max-width: 680px; margin: 32px auto; padding: 8px 28px 24px; background: var(--card); }
+h2 { font-size: 19px; margin: 28px 0 4px; }
+p { margin: 0; }
+main > p:first-child { margin-top: 24px; }
+a { color: var(--accent); }
+.note { margin-top: 32px; opacity: .85; }
+footer { max-width: 680px; margin: 0 auto 48px; padding: 0 28px; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 16px; }
